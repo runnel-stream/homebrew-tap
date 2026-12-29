@@ -2,29 +2,29 @@ class Runnel < Formula
   desc "Pipeline engine for Kubernetes that an AI agent can operate"
   homepage "https://runnel.stream"
   license "Apache-2.0"
-  version "0.3.4"
+  version "0.3.5"
 
-  base = "https://github.com/runnel-stream/runnel/releases/download/v0.3.4"
+  base = "https://github.com/runnel-stream/runnel/releases/download/v0.3.5"
 
   on_macos do
     on_arm do
-      url "#{base}/runnel_0.3.4_darwin_arm64.tar.gz"
-      sha256 "f705a2ed35fd1ee5475ba40e72415db9ef0240783141bfaab2df431935e589d3"
+      url "#{base}/runnel_0.3.5_darwin_arm64.tar.gz"
+      sha256 "f3444d3858030dab130c9ba5027d678fb268c9841788f276986f24815d4e4e61"
     end
     on_intel do
-      url "#{base}/runnel_0.3.4_darwin_amd64.tar.gz"
-      sha256 "e7c68d2bb48a9bc5bda41613aaf64c2c35eb0779a8e7fff5e8e2f3b43983ac75"
+      url "#{base}/runnel_0.3.5_darwin_amd64.tar.gz"
+      sha256 "fb3e851f22289086b5eb2ef48d10d1820a82749a0655d8db6b673a9f002b2b4e"
     end
   end
 
   on_linux do
     on_arm do
-      url "#{base}/runnel_0.3.4_linux_arm64.tar.gz"
-      sha256 "da96a5997a440af417d4b5cfe832f7daacfad6e590a48f5ffd305d819bde7aff"
+      url "#{base}/runnel_0.3.5_linux_arm64.tar.gz"
+      sha256 "fd7a746cccf94c3d0e6e244ebbbfd6234b246b79f40b313d8525d2daf6307f4b"
     end
     on_intel do
-      url "#{base}/runnel_0.3.4_linux_amd64.tar.gz"
-      sha256 "5a544f9102c6b580cae73e3629585a589605c66d48d8d00e671dd5e96f7ee58f"
+      url "#{base}/runnel_0.3.5_linux_amd64.tar.gz"
+      sha256 "ae733cbfee00cc6c21f5038d3462a7c6e9aeb9115afaf6b7ba5914f2656820c8"
     end
   end
 
